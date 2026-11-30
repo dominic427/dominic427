@@ -34,10 +34,10 @@ GitHub History/Stats
 > These repositories serve as project showcases, documenting
 > their architecture, implementation, and development.
 
-### [OpenWorldServers - OpenWorld Server Directory](github link)
+### [OpenWorldServers - OpenWorld Server Directory](https://github.com/dominic427/openworldservers-showcase)
 A website for advertisting and discovering community-hosted OpenWorld game servers. currently online and a work-in-progress [here](https://openworldservers.com) 
 
-### [Personal Homelab - Self-Hosted infrastructure](github link)
+### [Personal Homelab - Self-Hosted infrastructure](https://github.com/dominic427/homelab-showcase)
 A multi-node server environment for virtualization, game, application, and website hosting, storage, and programming.
 ###### and overall my biggest time and financial investment (more than my car!)
 
