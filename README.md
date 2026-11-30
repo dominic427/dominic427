@@ -1,5 +1,5 @@
 
-<img align="center" width="100%" src="banner3.png"/>
+<img align="center" width="100%" src="gitbann.png"/>
 
 
 
@@ -43,6 +43,62 @@ A multi-node server environment for virtualization, game, application, and websi
 
 
 
+
+
+## Tech & Tools Overview
+
+<table width="100%" align="center">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <p><strong>Platforms & Virtualization</p></strong>
+      <p>
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=proxmox,docker,linux,debian,arch,windows&theme=dark" alt="Platforms"/>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <p><strong>Networking & Web Infrastructure</p></strong>
+      <p>  
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=nginx,cloudflare,tailscale&theme=dark" alt="Networking"/>
+      <img src="https://porkbun.com/images/porkbun.comphpPkl2eU.svg" width="48" alt="Porkbun"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <p><strong>Programming & Scripting</p></strong>
+      <p>
+      <img src="https://skillicons.dev/icons?i=c,cpp,js,powershell,bash&theme=dark" alt="Programming"/>
+      </p>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <p><strong>Development Tools & Frameworks</p></strong>
+      <p>
+      <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,discordjs,nextjs,postgresql,git,vscode,portainer&theme=dark" alt="Development"/>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <strong>Self-Hosted Apps I Would Go to War For</strong>
+</p>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jellyfin.png" width="48" alt="Jellyfin"/> <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pterodactyl.png" width="48" alt="Pterodactyl"/>
+  <img src="https://snapotter.com/logo.png" width="48" alt="SnapOtter"/>
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dashy.png" width="48" alt="Dashy"/>
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/sonarr.png" width="48" alt="Sonarr"/>
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/radarr.png" width="48" alt="Radarr"/>
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/prowlarr.png" width="48" alt="Prowlarr"/>
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/n8n.png" width="48" alt="n8n"/>
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/truenas.png" width="48" alt="TrueNAS"/>
+</p>
+
+<p align="center">
+  <sub>All of the above are integral parts of my homelabbing, and skills I've acquired through many headaches and hours spent reading docs or in support forums. I wouldn't trade them for anything.</sub>
+</p>
+
+
 # Tech & Tools Overview
 
 ### Platforms & Virtualization
@@ -54,7 +110,7 @@ A multi-node server environment for virtualization, game, application, and websi
 ### Programming & Scripting
 ![Programming](https://skillicons.dev/icons?i=c,cpp,js,powershell,bash&theme=dark)
 
-### Frameowkrs, Databases, & Development Tools
+### Development Tools & Frameworks
 ![Development](https://go-skill-icons.vercel.app/api/icons?i=nodejs,discordjs,nextjs,postgresql,git,vscode,portainer&theme=dark)
 
 ### Self-Hosted Apps I Would Go to War For
