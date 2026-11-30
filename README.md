@@ -156,6 +156,8 @@ Competitive gaming
 
 Magic: The Gathering & D&D
 
+Audiophile
+
 <br>
 
 </div>
