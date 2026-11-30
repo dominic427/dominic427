@@ -83,12 +83,13 @@ A multi-node server environment for virtualization, game, application, and websi
 
 ## When I'm Not Behind My Four Monitors...
 
-<img align="left" src="assets/animecen.png" width="25%"/>
-<img align="right" src="assets/kirbycar.png" width="25%"/>
+<img align="left" src="animecen.png" width="25%"/>
+<img align="right" src="kirbycar.png" width="25%"/>
 
 <div align="center">
 
 <br>
+
 
 Attending anime conventions
 
