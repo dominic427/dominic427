@@ -25,7 +25,7 @@ GitHub History/Stats
 
 - outside of tech: anime and mtg/d&d? basically a nerd and geek
 
----
+
 
 ## Featured Projects
 
@@ -41,51 +41,75 @@ A website for advertisting and discovering community-hosted OpenWorld game serve
 A multi-node server environment for virtualization, game, application, and website hosting, storage, and programming.
 ###### and overall my biggest time and financial investment (more than my car!)
 
----
+
 
 ## Tech & Tools overview
 
 ### Platforms & Virtualization
-- pve, docker, linux, NAS, debian, arch, windows 10 & 11
+![Platforms](https://go-skill-icons.vercel.app/api/icons?i=proxmox,docker,linux,debian,arch,windows&theme=dark)
 
 ### Networking & Web Infastructure
-- nginx, cloudflare, porkbun, TAILSCALE i love tailscale, parsec
+![Networking](https://go-skill-icons.vercel.app/api/icons?i=nginx,cloudflare,tailscale&theme=dark) <img src="https://porkbun.com/images/porkbun.comphpPkl2eU.svg" width="48" alt="Porkbun"/>
 
 ### Programming & Scripting
-- C, Cpp, JS, powershell, bash
+![Programming](https://skillicons.dev/icons?i=c,cpp,js,powershell,bash&theme=dark)
 
 ### Frameowkrs, Databases, & Development tools
-- node.js, discord.js, postgresql, git, vs code, portainer?
+![Development](https://go-skill-icons.vercel.app/api/icons?i=nodejs,discordjs,nextjs,postgresql,git,vscode,portainer&theme=dark)
 
 ### Self-Hosted apps I would go to war for
-- Jellyfin, ptero, snapotter, dashy, arr stack, n8n, truenas
+
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jellyfin.png" width="48" alt="Jellyfin"/> <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pterodactyl.png" width="48" alt="Pterodactyl"/>
+<img src="https://snapotter.com/logo.png" width="48" alt="SnapOtter"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dashy.png" width="48" alt="Dashy"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/sonarr.png" width="48" alt="Sonarr"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/radarr.png" width="48" alt="Radarr"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/prowlarr.png" width="48" alt="Prowlarr"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/n8n.png" width="48" alt="n8n"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/truenas.png" width="48" alt="TrueNAS"/>
 
 
----
+
+#### All of the above are integral parts of my homelabbing, and skills ive aquired through many headaches and hours spent reading docs or in support forums. I wouldn't trade them for anything
+
+
+
 
 ## The actual hardware
 
-###### SCREW  THE BOXES, DO NEOFETCH ON EACH SERVER AND PUT IT HERE YEAH
+<img align="center" width="100%" src="homelab.png"/>
 
 
----
-## when im not behind my four monitors...
 
-- anime cons ive been to
+## When I'm Not Behind My Four Monitors...
 
-- my kirby car
+<img align="left" src="assets/animecen.png" width="25%"/>
+<img align="right" src="assets/kirbycar.png" width="25%"/>
 
-- compoetitive gaming
+<div align="center">
 
-- mtg & d&d
+<br>
 
-####  for this section i think make the bullets in the middle of the span, with a left image from an anime con, and a right image  of my car (i already got the images) ill make them square
+Attending anime conventions
+
+My Kirby-themed car
+
+Competitive gaming
+
+Magic: The Gathering & D&D
+
+<br>
+
+</div>
+
+<br clear="all"/>
+
 
 ## Connect with me
 
 - linked in, mailto: link, my portfolio website, idk about 
 
----
+
 
 ## What's next?
 #### [OpenWorld](https://www.play-openworld.com/) [Pterodactyl](https://pterodactyl.io/) Egg 
