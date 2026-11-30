@@ -99,38 +99,6 @@ A multi-node server environment for virtualization, game, application, and websi
 </p>
 
 
-# Tech & Tools Overview
-
-### Platforms & Virtualization
-![Platforms](https://go-skill-icons.vercel.app/api/icons?i=proxmox,docker,linux,debian,arch,windows&theme=dark)
-
-### Networking & Web Infastructure
-![Networking](https://go-skill-icons.vercel.app/api/icons?i=nginx,cloudflare,tailscale&theme=dark) <img src="https://porkbun.com/images/porkbun.comphpPkl2eU.svg" width="48" alt="Porkbun"/>
-
-### Programming & Scripting
-![Programming](https://skillicons.dev/icons?i=c,cpp,js,powershell,bash&theme=dark)
-
-### Development Tools & Frameworks
-![Development](https://go-skill-icons.vercel.app/api/icons?i=nodejs,discordjs,nextjs,postgresql,git,vscode,portainer&theme=dark)
-
-### Self-Hosted Apps I Would Go to War For
-
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jellyfin.png" width="48" alt="Jellyfin"/> <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pterodactyl.png" width="48" alt="Pterodactyl"/>
-<img src="https://snapotter.com/logo.png" width="48" alt="SnapOtter"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/dashy.png" width="48" alt="Dashy"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/sonarr.png" width="48" alt="Sonarr"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/radarr.png" width="48" alt="Radarr"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/prowlarr.png" width="48" alt="Prowlarr"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/n8n.png" width="48" alt="n8n"/>
-<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/truenas.png" width="48" alt="TrueNAS"/>
-
-
-
-#### All of the above are integral parts of my homelabbing, and skills ive aquired through many headaches and hours spent reading docs or in support forums. I wouldn't trade them for anything
-
-
-
-
 # The *Actual* hardware
 #### Below are my three main servers, and my workstation. This is where I run all my self-hosted applications, my game servers, NAS, and everything fun.
 
