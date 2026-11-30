@@ -15,15 +15,11 @@ GitHub History/Stats
 
 # Who am I?
 
-- comp sci student
+Hello, my name is Dominic, and I'm a CS student at UIC who is surrounded by computers even outside of campus. I work as a Level 1 IT Technician at Leading Edge Solutions in Northbrook, IL, working both on-site at dealerships as well as from home for remote troubleshooting. Outside of work and education, I have personally been into computers and creating with them since as young as 12 years old with a YouTube channel I actually wasn't allowed to have, though that didn't stop me from making amateur videos back when YouTube was still young. I started out learning more technical skills when I wanted to mod Minecraft, and continued on the path of being technologically savvy all the way through high school via making projects, jumping a robot over my principal, gathering over 3 PB of data in my Google Drive, and finally presently in college, now hosting and dealing with my own technical issues in my homelab. No longer causing headaches for another IT department, now I'm the IT department.
 
-- already working in IT
+Homelabbing is a huge hobby of mine. Messing with tech in general is big for me, from upgrading speakers and electrical systems in my car, to being a slight audiophile, my experience of engineering-related hobbies is vast. I've spent the majority of the money I've ever made on these systems, and they propelled me into the career path I'm on currently. I wish to be a systems administrator at a large company. I already have a lot of experience, and personally enjoy managing systems, networking, and servers in my own free time. Being able to do that while being paid would be a dream come true. I'm working towards that goal via getting my degree, my current job, and pursuing technical qualifications like the Network+ and A+ certifications most people in my field pursue.
 
-- into tech outside the classroom
-
-- home labbing, sys admin, networking, self hosting
-
-- outside of tech: anime and mtg/d&d? basically a nerd and geek
+Outside of tech, my world falls into nerdy dork hobbies. I enjoy anime and have since I was introduced to it in middle school. I've been to conventions, clubs, and even cosplayed characters with friends before. Outside of media, I enjoy Dungeons and Dragons, as well as board games, card games, and the popular TCG Magic: The Gathering. My entire life is surrounded by being a Nerd, the only external activity I enjoy that wouldn't fit that demographic would be tennis, a sport i played in high school... alongside math team 😭
 
 
 
