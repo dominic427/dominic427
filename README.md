@@ -13,7 +13,7 @@ GitHub History/Stats
 -->
 
 
-## Who am I?
+# Who am I?
 
 - comp sci student
 
@@ -27,7 +27,7 @@ GitHub History/Stats
 
 
 
-## Featured Projects
+# Featured Projects
 
 
 > [!NOTE]
@@ -43,7 +43,7 @@ A multi-node server environment for virtualization, game, application, and websi
 
 
 
-## Tech & Tools overview
+# Tech & Tools overview
 
 ### Platforms & Virtualization
 ![Platforms](https://go-skill-icons.vercel.app/api/icons?i=proxmox,docker,linux,debian,arch,windows&theme=dark)
@@ -75,13 +75,14 @@ A multi-node server environment for virtualization, game, application, and websi
 
 
 
-## The actual hardware
+# The actual hardware
+#### Below are my three main servers, and my workstation. This is where I run all my self-hosted applications, my game servers, NAS, and everything fun.
 
 <img align="center" width="100%" src="homelab.png"/>
 
 
 
-## When I'm Not Behind My Four Monitors...
+# When I'm Not Behind My Four Monitors...
 
 <img align="left" src="animecen.png" width="25%"/>
 <img align="right" src="kirbycar.png" width="25%"/>
@@ -108,57 +109,15 @@ Magic: The Gathering & D&D
 
 ## Connect with me
 
-- linked in, mailto: link, my portfolio website, idk about 
+- [LinkedIn](https://www.linkedin.com/in/mrlopezdev/) 
+- [Portfolio Website](https://mrlopez.dev)
 
 
 
 ## What's next?
-#### [OpenWorld](https://www.play-openworld.com/) [Pterodactyl](https://pterodactyl.io/) Egg 
+#### [OpenWorld](https://www.play-openworld.com/) [Pterodactyl](https://pterodactyl.io/) Egg  <img align="right" width="150" src="ilovekirb.gif"/>
 - an open-source server egg to simplify hosting dedicated OpenWorld servers.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-###### six, image test?
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="45" height="45" alt="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/proxmox/proxmox-original.svg" width="45" height="45" alt="Proxmox"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" width="45" height="45" alt="Nginx"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="45" height="45" alt="Cloudflare"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" width="45" height="45" alt="Ubuntu"/>
-
-
-
-![Infrastructure](https://skillicons.dev/icons?i=linux,docker,nginx,cloudflare,ubuntu,debian,bash,powershell&theme=dark)
-
-### Programming & Development
-
-![Development](https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,nextjs,postgres,vscode,git&theme=dark)
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/debian/debian-original.svg" width="45" height="45" alt="Debian"/>
-</p>
-
-[![Website](https://img.shields.io/badge/Website-005a9c?style=for-the-badge&logo=firefox&logoColor=white)](https://mrlopez.dev)
-
-[![Steam](https://img.shields.io/badge/Steam-171a21?style=for-the-badge&logo=steam&logoColor=white)](YOUR_STEAM_URL)
-
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](YOUR_DISCORD_URL)
-
-
-<img align="right" width="150" src="ilovekirb.gif"/>
+#### Updated Miku Bot (discord.js)
+- one of my most popular projects, so I should probably make it work again
 
 
