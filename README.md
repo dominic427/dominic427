@@ -43,7 +43,7 @@ A multi-node server environment for virtualization, game, application, and websi
 
 
 
-# Tech & Tools overview
+# Tech & Tools Overview
 
 ### Platforms & Virtualization
 ![Platforms](https://go-skill-icons.vercel.app/api/icons?i=proxmox,docker,linux,debian,arch,windows&theme=dark)
@@ -54,10 +54,10 @@ A multi-node server environment for virtualization, game, application, and websi
 ### Programming & Scripting
 ![Programming](https://skillicons.dev/icons?i=c,cpp,js,powershell,bash&theme=dark)
 
-### Frameowkrs, Databases, & Development tools
+### Frameowkrs, Databases, & Development Tools
 ![Development](https://go-skill-icons.vercel.app/api/icons?i=nodejs,discordjs,nextjs,postgresql,git,vscode,portainer&theme=dark)
 
-### Self-Hosted apps I would go to war for
+### Self-Hosted Apps I Would Go to War For
 
 <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/jellyfin.png" width="48" alt="Jellyfin"/> <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/pterodactyl.png" width="48" alt="Pterodactyl"/>
 <img src="https://snapotter.com/logo.png" width="48" alt="SnapOtter"/>
@@ -75,7 +75,7 @@ A multi-node server environment for virtualization, game, application, and websi
 
 
 
-# The actual hardware
+# The *Actual* hardware
 #### Below are my three main servers, and my workstation. This is where I run all my self-hosted applications, my game servers, NAS, and everything fun.
 
 <img align="center" width="100%" src="homelab.png"/>
@@ -107,14 +107,14 @@ Magic: The Gathering & D&D
 <br clear="all"/>
 
 
-## Connect with me
+## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/mrlopezdev/) 
 - [Portfolio Website](https://mrlopez.dev)
 
 
 
-## What's next?
+## What's Next?
 #### [OpenWorld](https://www.play-openworld.com/) [Pterodactyl](https://pterodactyl.io/) Egg  <img align="right" width="150" src="ilovekirb.gif"/>
 - an open-source server egg to simplify hosting dedicated OpenWorld servers.
 #### Updated Miku Bot (discord.js)
