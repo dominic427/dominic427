@@ -19,7 +19,7 @@ Hello, my name is Dominic, and I'm a CS student at UIC who is surrounded by comp
 
 Homelabbing is a huge hobby of mine. Messing with tech in general is big for me, from upgrading speakers and electrical systems in my car, to being a slight audiophile, my experience of engineering-related hobbies is vast. I've spent the majority of the money I've ever made on these systems, and they propelled me into the career path I'm on currently. I wish to be a systems administrator at a large company. I already have a lot of experience, and personally enjoy managing systems, networking, and servers in my own free time. Being able to do that while being paid would be a dream come true. I'm working towards that goal via getting my degree, my current job, and pursuing technical qualifications like the Network+ and A+ certifications most people in my field pursue.
 
-Outside of tech, my world falls into nerdy dork hobbies. I enjoy anime and have since I was introduced to it in middle school. I've been to conventions, clubs, and even cosplayed characters with friends before. Outside of media, I enjoy Dungeons and Dragons, as well as board games, card games, and the popular TCG Magic: The Gathering. My entire life is surrounded by being a Nerd, the only external activity I enjoy that wouldn't fit that demographic would be tennis, a sport i played in high school... alongside math team 😭
+Outside of tech, my world falls into nerdy dork hobbies. I enjoy anime and have since I was introduced to it in middle school. I've been to conventions, clubs, and even cosplayed characters with friends before. Outside of media, I enjoy Dungeons & Dragons, as well as board games, card games, and the popular TCG Magic: The Gathering. My entire life is surrounded by being a nerd, the only external activity I enjoy that wouldn't fit that demographic would be tennis, a sport I played in high school... alongside math team 😭
 
 
 
@@ -31,9 +31,9 @@ Outside of tech, my world falls into nerdy dork hobbies. I enjoy anime and have 
 > their architecture, implementation, and development.
 
 ### [OpenWorldServers - OpenWorld Server Directory](https://github.com/dominic427/openworldservers-showcase)
-A website for advertisting and discovering community-hosted OpenWorld game servers. currently online and a work-in-progress [here](https://openworldservers.com) 
+A website for advertising and discovering community-hosted OpenWorld game servers. Currently online and a work-in-progress [here](https://openworldservers.com) 
 
-### [Personal Homelab - Self-Hosted infrastructure](https://github.com/dominic427/homelab-showcase)
+### [Personal Homelab - Self-Hosted Infrastructure](https://github.com/dominic427/homelab-showcase)
 A multi-node server environment for virtualization, game, application, and website hosting, storage, and programming.
 ###### and overall my biggest time and financial investment (more than my car!)
 
@@ -95,7 +95,7 @@ A multi-node server environment for virtualization, game, application, and websi
 </p>
 
 
-# The *Actual* hardware
+# The *Actual* Hardware
 #### Below are my three main servers, and my workstation. This is where I run all my self-hosted applications, my game servers, NAS, and everything fun.
 
 <img align="center" width="100%" src="homelab.png"/>
